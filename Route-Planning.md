@@ -1,5 +1,3 @@
-# Route Planning
-
 Route planning is a critical aspect of executive protection. It involves determining the best routes for all travel, including backup routes in case of emergencies or unexpected situations. This includes not just the route from a home to a workplace, but also routes to other places the principal might visit, such as restaurants, meeting places, or event venues.
 
 ## Objectives
