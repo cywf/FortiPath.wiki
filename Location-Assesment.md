@@ -1,5 +1,3 @@
-# Location Assessment
-
 Location assessment is a vital part of executive protection. It involves a member of the protection team visiting a location before the principal to assess its security. This process helps identify potential risks, safe zones, exits, and gives the team a general understanding of the layout. This knowledge can significantly enhance the team's response effectiveness if an emergency occurs.
 
 ## Objectives
