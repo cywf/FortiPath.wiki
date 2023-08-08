@@ -1,5 +1,3 @@
-# Custom AI Deployment in FortiPath
-
 ## Introduction to Custom AI Deployment
 
 Custom AI Deployment refers to the process of designing, training, and deploying artificial intelligence models tailored to specific tasks or requirements. In the context of FortiPath, custom AI deployment plays a vital role in enhancing the efficiency, security, and adaptability of executive protection operations.
